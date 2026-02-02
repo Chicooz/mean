@@ -105,6 +105,16 @@ If you are using node instead of grunt, it is very similar:
 
 > NOTE: Running Node.js applications in the __production__ environment enables caching, which is disabled by default in all other environments.
 
+## Main Module
+
+The main module of this application is responsible for initializing the server and setting up the primary routes and middleware. It uses Express to handle HTTP requests and connects to MongoDB using Mongoose. The module also integrates Passport for authentication and AngularJS for the frontend.
+
+### Key Components
+- **Express**: Manages the server and routes.
+- **Mongoose**: Connects to MongoDB and defines data models.
+- **Passport**: Provides authentication strategies.
+- **AngularJS**: Handles the frontend logic and views.
+
 ## Getting Started
   We pre-included an article example, check it out:
   * [The Model](app/models/article.js) - Where we define our object schema.
