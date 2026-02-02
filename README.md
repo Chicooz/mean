@@ -105,6 +105,15 @@ If you are using node instead of grunt, it is very similar:
 
 > NOTE: Running Node.js applications in the __production__ environment enables caching, which is disabled by default in all other environments.
 
+## Main Module
+The main module of this application is responsible for setting up the Express server, connecting to the MongoDB database, and configuring middleware and routes. It initializes the application by:
+
+1. Loading environment configurations.
+2. Connecting to MongoDB using Mongoose.
+3. Setting up Express middleware for request parsing, session management, and authentication.
+4. Defining routes for user authentication and article management.
+5. Starting the server on the specified port.
+
 ## Getting Started
   We pre-included an article example, check it out:
   * [The Model](app/models/article.js) - Where we define our object schema.
