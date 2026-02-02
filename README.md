@@ -105,6 +105,19 @@ If you are using node instead of grunt, it is very similar:
 
 > NOTE: Running Node.js applications in the __production__ environment enables caching, which is disabled by default in all other environments.
 
+## Main Module Documentation
+
+### Overview
+The main module of this application is responsible for initializing the server and setting up the core middleware and routes. It uses Express as the web framework and integrates with MongoDB via Mongoose for data persistence.
+
+### Key Components
+- **Server Initialization**: The server is started using either Grunt or directly with Node.js.
+- **Middleware**: Includes body parsing, session management, and authentication using Passport.
+- **Routing**: Defines routes for user authentication, article management, and serves the AngularJS frontend.
+
+### Target Audience
+This documentation is intended for developers who are familiar with Node.js and the MEAN stack. It assumes knowledge of JavaScript, Express, and MongoDB.
+
 ## Getting Started
   We pre-included an article example, check it out:
   * [The Model](app/models/article.js) - Where we define our object schema.
